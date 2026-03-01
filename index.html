@@ -1,0 +1,172 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio Richard Firmansyah - Web Developer & Software Engineer. Lihat proyek-proyek terbaik saya.">
+    <meta name="keywords" content="portfolio, web developer, software engineer, programmer, indonesia">
+    <meta name="author" content="Richard Firmansyah">
+    <meta property="og:title" content="Richard Firmansyah | Portfolio">
+    <meta property="og:description" content="Web Developer & Software Engineer">
+    <meta property="og:type" content="website">
+    <title>Richard Firmansyah | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#beranda" class="nav-logo"><span class="logo-bracket">&lt;</span>Richard Firmansyah<span class="logo-bracket"> /&gt;</span></a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#beranda" class="nav-link active">Beranda</a></li>
+                <li><a href="#tentang" class="nav-link">Tentang</a></li>
+                <li><a href="#keahlian" class="nav-link">Keahlian</a></li>
+                <li><a href="#proyek" class="nav-link">Proyek</a></li>
+                <li><a href="#kontak" class="nav-link">Kontak</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu"><span class="hamburger"></span></button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="beranda">
+        <canvas id="particleCanvas"></canvas>
+        <div class="hero-content">
+            <div class="hero-badge"><span class="badge-dot"></span> Tersedia untuk kerja sama</div>
+            <h1 class="hero-title">Halo, Saya <span class="gradient-text">Richard Firmansyah</span></h1>
+            <div class="hero-subtitle"><span class="typed-prefix">Saya seorang </span><span class="typed-text" id="typedText"></span><span class="typed-cursor">|</span></div>
+            <p class="hero-description">Membangun pengalaman digital yang menakjubkan dengan kode yang bersih dan desain yang modern. Berfokus pada performa, aksesibilitas, dan estetika.</p>
+            <div class="hero-cta">
+                <a href="#proyek" class="btn btn-primary"><i class='bx bx-rocket'></i> Lihat Proyek</a>
+                <a href="#kontak" class="btn btn-outline"><i class='bx bx-envelope'></i> Hubungi Saya</a>
+            </div>
+            <div class="hero-socials">
+                <a href="https://github.com/copetpasarsenin" target="_blank" rel="noopener" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                <a href="https://www.linkedin.com/in/richard-firmansyah-0b039a3b4" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                <a href="https://www.instagram.com/richrdfirmnsyah" target="_blank" rel="noopener" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+            </div>
+        </div>
+        <div class="scroll-indicator"><div class="mouse"><div class="mouse-wheel"></div></div><span>Gulir ke bawah</span></div>
+    </section>
+
+    <!-- TENTANG -->
+    <section class="section" id="tentang">
+        <div class="container">
+            <div class="section-header"><span class="section-subtitle">Kenali Saya</span><h2 class="section-title">Tentang <span class="gradient-text">Saya</span></h2></div>
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="img/foto profil.jpeg" alt="Richard Firmansyah" style="width:100%;height:100%;object-fit:cover;border-radius:var(--radius-xl);">
+                        <div class="image-decoration"></div>
+                        <div class="image-dots"></div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h3 class="about-heading">Web Developer & Software Engineer</h3>
+                    <p class="about-text">Saya adalah seorang developer yang bersemangat dalam menciptakan solusi digital yang inovatif. Dengan pengalaman dalam pengembangan web dan perangkat lunak, saya selalu berusaha memberikan hasil terbaik dengan standar kode yang tinggi.</p>
+                    <p class="about-text">Saya percaya bahwa teknologi yang baik tidak hanya berfungsi dengan sempurna, tetapi juga memberikan pengalaman yang luar biasa bagi pengguna. Setiap proyek yang saya kerjakan dibangun dengan perhatian terhadap detail dan kualitas.</p>
+                    <div class="about-stats">
+                        <div class="stat-card"><span class="stat-number" data-target="5">0</span><span class="stat-suffix">+</span><span class="stat-label">Proyek Selesai</span></div>
+                        <div class="stat-card"><span class="stat-number" data-target="5">0</span><span class="stat-suffix">+</span><span class="stat-label">Teknologi</span></div>
+                        <div class="stat-card"><span class="stat-number" data-target="2">0</span><span class="stat-suffix">+</span><span class="stat-label">Tahun Belajar</span></div>
+                    </div>
+                    <a href="#kontak" class="btn btn-primary"><i class='bx bx-download'></i> Unduh CV</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KEAHLIAN -->
+    <section class="section section-alt" id="keahlian">
+        <div class="container">
+            <div class="section-header"><span class="section-subtitle">Kemampuan Teknis</span><h2 class="section-title">Keahlian <span class="gradient-text">Saya</span></h2></div>
+            <div class="skills-grid">
+                <div class="skill-card"><div class="skill-icon"><i class='bx bxl-html5'></i></div><h3 class="skill-name">HTML5</h3><div class="skill-bar"><div class="skill-progress" data-progress="95"></div></div><span class="skill-percent">95%</span></div>
+                <div class="skill-card"><div class="skill-icon"><i class='bx bxl-css3'></i></div><h3 class="skill-name">CSS3</h3><div class="skill-bar"><div class="skill-progress" data-progress="90"></div></div><span class="skill-percent">90%</span></div>
+                <div class="skill-card"><div class="skill-icon"><i class='bx bxl-javascript'></i></div><h3 class="skill-name">JavaScript</h3><div class="skill-bar"><div class="skill-progress" data-progress="85"></div></div><span class="skill-percent">85%</span></div>
+                <div class="skill-card"><div class="skill-icon"><i class='bx bxl-go-lang'></i></div><h3 class="skill-name">Go (Golang)</h3><div class="skill-bar"><div class="skill-progress" data-progress="80"></div></div><span class="skill-percent">80%</span></div>
+                <div class="skill-card"><div class="skill-icon"><i class='bx bxl-php'></i></div><h3 class="skill-name">PHP / Laravel</h3><div class="skill-bar"><div class="skill-progress" data-progress="80"></div></div><span class="skill-percent">80%</span></div>
+                <div class="skill-card"><div class="skill-icon"><i class='bx bxl-python'></i></div><h3 class="skill-name">Python</h3><div class="skill-bar"><div class="skill-progress" data-progress="75"></div></div><span class="skill-percent">75%</span></div>
+                <div class="skill-card"><div class="skill-icon"><i class='bx bxs-data'></i></div><h3 class="skill-name">MySQL</h3><div class="skill-bar"><div class="skill-progress" data-progress="85"></div></div><span class="skill-percent">85%</span></div>
+                <div class="skill-card"><div class="skill-icon"><i class='bx bxl-git'></i></div><h3 class="skill-name">Git & GitHub</h3><div class="skill-bar"><div class="skill-progress" data-progress="85"></div></div><span class="skill-percent">85%</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROYEK -->
+    <section class="section" id="proyek">
+        <div class="container">
+            <div class="section-header"><span class="section-subtitle">Karya Terbaik</span><h2 class="section-title">Proyek <span class="gradient-text">Saya</span></h2></div>
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="semua">Semua</button>
+                <button class="filter-btn" data-filter="web">Web App</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+                <button class="filter-btn" data-filter="lainnya">Lainnya</button>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-category="web">
+                    <div class="project-image"><img src="img/foto laundry.png" alt="Laundr App" style="width:100%;height:100%;object-fit:cover;"><div class="project-overlay"><div class="project-links"><a href="#" target="_blank" class="project-link" aria-label="Live Demo"><i class='bx bx-link-external'></i></a><a href="#" target="_blank" class="project-link" aria-label="GitHub"><i class='bx bxl-github'></i></a></div></div></div>
+                    <div class="project-info"><h3 class="project-title">Laundr App</h3><p class="project-desc">Aplikasi manajemen laundry dengan fitur pembayaran online, pelacakan pesanan, dan dashboard admin.</p><div class="project-tags"><span class="tag">Go</span><span class="tag">HTML</span><span class="tag">MySQL</span><span class="tag">Midtrans</span></div></div>
+                </div>
+                <div class="project-card" data-category="web">
+                    <div class="project-image"><img src="img/emart.png" alt="E-Mart" style="width:100%;height:100%;object-fit:cover;"><div class="project-overlay"><div class="project-links"><a href="#" target="_blank" class="project-link" aria-label="Live Demo"><i class='bx bx-link-external'></i></a><a href="#" target="_blank" class="project-link" aria-label="GitHub"><i class='bx bxl-github'></i></a></div></div></div>
+                    <div class="project-info"><h3 class="project-title">E-Mart</h3><p class="project-desc">Platform e-commerce dengan arsitektur MVC dan OOP, fitur keranjang belanja, serta integrasi pembayaran Midtrans.</p><div class="project-tags"><span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">MySQL</span><span class="tag">Midtrans</span></div></div>
+                </div>
+                <div class="project-card" data-category="lainnya">
+                    <div class="project-image"><img src="img/gambar netpro.png" alt="PyNetScanner" style="width:100%;height:100%;object-fit:cover;"><div class="project-overlay"><div class="project-links"><a href="#" target="_blank" class="project-link" aria-label="Live Demo"><i class='bx bx-link-external'></i></a><a href="#" target="_blank" class="project-link" aria-label="GitHub"><i class='bx bxl-github'></i></a></div></div></div>
+                    <div class="project-info"><h3 class="project-title">PyNetScanner</h3><p class="project-desc">Aplikasi pemindai jaringan dengan fitur traceroute, port scanning, dan analisis jaringan berbasis GUI.</p><div class="project-tags"><span class="tag">Python</span><span class="tag">Tkinter</span><span class="tag">Network</span></div></div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section class="section section-alt" id="kontak">
+        <div class="container">
+            <div class="section-header"><span class="section-subtitle">Mari Terhubung</span><h2 class="section-title">Hubungi <span class="gradient-text">Saya</span></h2></div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3 class="contact-heading">Mari Bekerja Sama!</h3>
+                    <p class="contact-text">Punya proyek menarik atau ingin berdiskusi? Jangan ragu untuk menghubungi saya. Saya selalu terbuka untuk peluang baru dan kolaborasi yang menarik.</p>
+                    <div class="contact-details">
+                        <div class="contact-item"><div class="contact-icon"><i class='bx bx-envelope'></i></div><div><span class="contact-label">Email</span><span class="contact-value">richardfirmansyah57@gmail.com</span></div></div>
+                        <div class="contact-item"><div class="contact-icon"><i class='bx bx-map'></i></div><div><span class="contact-label">Lokasi</span><span class="contact-value">Indonesia</span></div></div>
+                        <div class="contact-item"><div class="contact-icon"><i class='bx bx-phone'></i></div><div><span class="contact-label">Telepon</span><span class="contact-value">+62 xxx xxxx xxxx</span></div></div>
+                    </div>
+                    <div class="contact-socials">
+                        <a href="https://github.com/copetpasarsenin" target="_blank" rel="noopener"><i class='bx bxl-github'></i></a>
+                        <a href="https://www.linkedin.com/in/richard-firmansyah-0b039a3b4" target="_blank" rel="noopener"><i class='bx bxl-linkedin'></i></a>
+                        <a href="https://www.instagram.com/richrdfirmnsyah" target="_blank" rel="noopener"><i class='bx bxl-instagram'></i></a>
+                        <a href="https://wa.me/" target="_blank" rel="noopener"><i class='bx bxl-whatsapp'></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm" action="https://formspree.io/f/your-form-id" method="POST">
+                    <div class="form-group"><input type="text" id="nama" name="nama" class="form-input" placeholder=" " required><label for="nama" class="form-label">Nama Lengkap</label></div>
+                    <div class="form-group"><input type="email" id="email" name="email" class="form-input" placeholder=" " required><label for="email" class="form-label">Alamat Email</label></div>
+                    <div class="form-group"><input type="text" id="subjek" name="subjek" class="form-input" placeholder=" "><label for="subjek" class="form-label">Subjek</label></div>
+                    <div class="form-group"><textarea id="pesan" name="pesan" class="form-input form-textarea" placeholder=" " required></textarea><label for="pesan" class="form-label">Pesan Anda</label></div>
+                    <button type="submit" class="btn btn-primary btn-full"><i class='bx bx-send'></i> Kirim Pesan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <a href="#beranda" class="footer-logo"><span class="logo-bracket">&lt;</span>Richard Firmansyah<span class="logo-bracket"> /&gt;</span></a>
+                <p class="footer-text">Dibangun dengan <span class="footer-heart">&#10084;</span> dan banyak &#9749;</p>
+                <p class="footer-copy">&copy; 2026 Richard Firmansyah. Hak Cipta Dilindungi.</p>
+            </div>
+        </div>
+        <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas"><i class='bx bx-chevron-up'></i></button>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
