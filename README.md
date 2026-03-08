@@ -1,4 +1,4 @@
-﻿# Portfolio - Achmad
+﻿# Portfolio - Richard
 
 Website portfolio pribadi dengan desain modern, tema gelap, dan animasi yang halus.
 
