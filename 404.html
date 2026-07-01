@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 — Halaman Tidak Ditemukan | Richard Firmansyah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700;900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <style>
+        :root {
+            --bg-primary: #0a0a0f;
+            --text-primary: #e8e8f0;
+            --text-secondary: #a0a0b8;
+            --accent-primary: #7c3aed;
+            --accent-secondary: #06b6d4;
+            --accent-tertiary: #ec4899;
+            --accent-gradient: linear-gradient(135deg, #7c3aed, #06b6d4, #ec4899);
+            --accent-gradient-text: linear-gradient(135deg, #a78bfa, #22d3ee, #f472b6);
+            --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: var(--font-primary);
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 24px;
+            overflow: hidden;
+            position: relative;
+        }
+        body::before {
+            content: '';
+            position: absolute;
+            top: -20%;
+            left: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(124,58,237,0.15) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 8s ease-in-out infinite;
+        }
+        body::after {
+            content: '';
+            position: absolute;
+            bottom: -10%;
+            right: -10%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(6,182,212,0.12) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 10s ease-in-out infinite reverse;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        .wrapper {
+            position: relative;
+            z-index: 1;
+            max-width: 600px;
+        }
+        .error-code {
+            font-family: var(--font-mono);
+            font-size: clamp(6rem, 15vw, 10rem);
+            font-weight: 900;
+            background: var(--accent-gradient-text);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1;
+            margin-bottom: 16px;
+            animation: fadeInUp 0.8s ease both;
+        }
+        .error-divider {
+            width: 60px;
+            height: 3px;
+            background: var(--accent-gradient);
+            border-radius: 2px;
+            margin: 0 auto 24px;
+            animation: fadeInUp 0.8s ease 0.2s both;
+        }
+        .error-heading {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+            animation: fadeInUp 0.8s ease 0.3s both;
+        }
+        .error-text {
+            font-size: 1rem;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin-bottom: 36px;
+            animation: fadeInUp 0.8s ease 0.4s both;
+        }
+        .error-links {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: fadeInUp 0.8s ease 0.5s both;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 14px 28px;
+            font-size: .95rem;
+            font-weight: 600;
+            font-family: var(--font-primary);
+            border-radius: 9999px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        .btn-primary {
+            background: var(--accent-gradient);
+            color: #fff;
+            box-shadow: 0 4px 20px rgba(124,58,237,0.3);
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(124,58,237,0.5);
+        }
+        .btn-outline {
+            background: transparent;
+            color: var(--text-primary);
+            border: 2px solid rgba(255,255,255,0.08);
+        }
+        .btn-outline:hover {
+            border-color: var(--accent-primary);
+            color: var(--accent-primary);
+            background: rgba(124,58,237,0.08);
+        }
+        .footer {
+            margin-top: 48px;
+            font-size: .8rem;
+            color: rgba(160,160,184,0.5);
+            animation: fadeInUp 0.8s ease 0.6s both;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="error-code">404</div>
+        <div class="error-divider"></div>
+        <h1 class="error-heading">Halaman Tidak Ditemukan</h1>
+        <p class="error-text">Sepertinya halaman yang kamu cari sudah dipindahkan, dihapus, atau mungkin tidak pernah ada. Jangan khawatir — ayo kembali ke halaman utama.</p>
+        <div class="error-links">
+            <a href="./" class="btn btn-primary">&#8592; Kembali ke Beranda</a>
+            <a href="./#kontak" class="btn btn-outline">Hubungi Saya</a>
+        </div>
+        <div class="footer">&copy; 2026 Richard Firmansyah</div>
+    </div>
+</body>
+</html>
