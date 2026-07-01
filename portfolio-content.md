@@ -18,7 +18,7 @@
 |-------|-------|------------|
 | **Landing Page** | Rp500.000 | 1 halaman, responsive mobile-first, SEO dasar, formulir kontak, integrasi WhatsApp, revisi 2x |
 | **Company Profile** | Rp1.500.000 | 5 halaman, responsive, SEO optimasi lengkap, formulir kontak, integrasi WhatsApp, Google Maps, revisi 3x |
-| **Toko Online** | Rp3.000.000 | Semua fitur Company Profile + keranjang belanja, payment gateway Midtrans, dashboard admin, manajemen produk & pesanan, SEO penuh, revisi 5x |
+| **Toko Online** | Rp4.500.000 | Semua fitur Company Profile + keranjang belanja, payment gateway Midtrans, dashboard admin, manajemen produk & pesanan, SEO penuh, revisi 5x. **Nilai tambah:** Integrasi Midtrans & dashboard admin — fitur yang biasanya dijual terpisah seharga Rp1-2jt — sudah termasuk dalam paket. |
 
 ---
 
@@ -121,4 +121,26 @@
 
 ## 💡 Value Proposition
 
-> "Harga UMKM, hasil enterprise" — Website profesional dengan teknologi modern (payment gateway, SEO, responsive) dengan harga yang terjangkau untuk bisnis kecil-menengah Indonesia.
+> "Harga UMKM, hasil enterprise" — Website profesional dengan teknologi modern (payment gateway, SEO, responsive) dengan harga mulai Rp500rb hingga Rp4,5jt, terjangkau untuk bisnis kecil-menengah Indonesia.
+
+---
+
+## ❓ FAQ (Pertanyaan Umum)
+
+**Q: Berapa lama proses pembuatan website?**
+A: Landing Page 3–5 hari, Company Profile 7–10 hari, Toko Online 14–21 hari — tergantung kompleksitas & kecepatan klien memberikan konten.
+
+**Q: Apakah harga sudah termasuk hosting & domain?**
+A: Harga hanya untuk jasa pembuatan. Hosting & domain terpisah (±Rp150rb–300rb/tahun). Saya bantu setup awal gratis.
+
+**Q: Bagaimana proses revisi?**
+A: Setiap paket ada kuota revisi gratis (2x, 3x, 5x sesuai paket). Di luar kuota dikenakan biaya tambahan.
+
+**Q: Apakah bisa maintenance setelah website selesai?**
+A: Bisa! Layanan maintenance opsional mulai Rp150rb/bulan — update konten, perbaikan bug, tambahan fitur kecil.
+
+**Q: Apakah website mobile-friendly?**
+A: 100% responsive mobile-first — standar wajib di semua paket, bukan fitur tambahan.
+
+**Q: Metode pembayaran apa yang tersedia?**
+A: Transfer bank (BCA, Mandiri, BRI) atau QRIS/e-wallet (GoPay, OVO, DANA). DP 50% di awal, pelunasan setelah website jadi.

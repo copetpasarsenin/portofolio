@@ -163,12 +163,25 @@ input,textarea{font-family:inherit;outline:none;border:none}
 .pricing-features{list-style:none;text-align:left;margin-bottom:28px;display:flex;flex-direction:column;gap:12px;flex-grow:1}
 .pricing-features li{display:flex;align-items:center;gap:10px;font-size:.9rem;color:var(--text-secondary)}
 .pricing-features li i{font-size:1.1rem;color:#22c55e;flex-shrink:0}
+.pricing-value-note{font-size:.8rem;color:var(--text-muted);text-align:left;line-height:1.6;padding:12px 14px;margin-bottom:20px;background:rgba(124,58,237,0.06);border-left:3px solid var(--accent-primary);border-radius:0 var(--radius-sm) var(--radius-sm) 0}
 /* Testimonial Cards */
 .testimonials-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
 .testimonial-card{background:var(--bg-card);border:1px solid var(--bg-glass-border);border-radius:var(--radius-lg);padding:36px 28px;transition:var(--transition-slow);position:relative;overflow:hidden}
 .testimonial-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--accent-gradient);transform:scaleX(0);transform-origin:left;transition:transform .5s ease}
 .testimonial-card:hover::before{transform:scaleX(1)}
 .testimonial-card:hover{border-color:rgba(124,58,237,0.3);transform:translateY(-6px);box-shadow:0 12px 40px rgba(124,58,237,0.1);background:var(--bg-card-hover)}
+/* FAQ */
+.faq-list{max-width:800px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+.faq-item{border:1px solid var(--bg-glass-border);border-radius:var(--radius-md);background:var(--bg-card);transition:var(--transition-base);overflow:hidden}
+.faq-item:hover{border-color:rgba(124,58,237,0.25)}
+.faq-question{width:100%;display:flex;justify-content:space-between;align-items:center;padding:18px 22px;background:none;border:none;color:var(--text-primary);font-size:.95rem;font-weight:600;cursor:pointer;text-align:left;gap:16px;font-family:var(--font-primary);transition:color .2s ease}
+.faq-question:hover{color:var(--accent-primary)}
+.faq-question[aria-expanded="true"]{color:var(--accent-primary)}
+.faq-icon{font-size:1.3rem;transition:transform .3s ease;flex-shrink:0}
+.faq-question[aria-expanded="true"] .faq-icon{transform:rotate(180deg)}
+.faq-answer{max-height:0;overflow:hidden;transition:max-height .4s cubic-bezier(0.4,0,0.2,1)}
+.faq-answer p{padding:0 22px 18px;font-size:.9rem;color:var(--text-secondary);line-height:1.7}
+.faq-item.active .faq-answer{max-height:300px;padding:0}
 .testimonial-stars{margin-bottom:16px;display:flex;gap:4px}
 .testimonial-stars i{font-size:1.2rem;color:#f59e0b}
 .testimonial-text{font-size:1rem;color:var(--text-secondary);line-height:1.8;margin-bottom:24px;font-style:italic}
